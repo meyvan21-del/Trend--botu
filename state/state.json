@@ -13,8 +13,8 @@
    },
    "cool": {},
    "lastPx": {
-    "ETH": 1633.1,
-    "BTC": 58819.8,
+    "ETH": 1644.27,
+    "BTC": 58936.66,
     "ARB": 0.1458,
     "LINK": 10.001,
     "GMX": 7.75
@@ -53,8 +53,8 @@
   "tok": {}
  },
  "eq": 1000,
- "lastRun": 1796057618589,
- "savedAt": 1796057618589,
+ "lastRun": 1796061411431,
+ "savedAt": 1796061411431,
  "assets": [
   "ETH",
   "BTC"
@@ -62,12 +62,12 @@
  "maxPositions": 2,
  "scan": {
   "ETH": {
-   "price": 1633.1,
+   "price": 1644.27,
    "trendUp": false,
    "breakout": 1755.22
   },
   "BTC": {
-   "price": 58819.8,
+   "price": 58936.66,
    "trendUp": false,
    "breakout": 62248.91
   }
